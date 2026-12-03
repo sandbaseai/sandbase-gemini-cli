@@ -1,0 +1,21 @@
+{
+  "name": "sandbase",
+  "version": "0.1.0",
+  "description": "Find AI models and data APIs, inspect their inputs and prices, and run selected tools with your SandBase account.",
+  "mcpServers": {
+    "sandbase": {
+      "httpUrl": "https://api.sandbase.ai/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SANDBASE_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "SandBase API key",
+      "description": "Use a dedicated SandBase API key from https://www.sandbase.ai/console/keys. Enter the key without a Bearer prefix.",
+      "envVar": "SANDBASE_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
